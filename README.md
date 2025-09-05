@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**PanchoBubble/PanchoBubble** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Fullstack Developer
 
-Here are some ideas to get you started:
+I'm a passionate fullstack developer specializing in modern web technologies and blockchain development. I build scalable applications and help businesses establish their digital presence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+**Languages & Frameworks:**
+- JavaScript / TypeScript
+- Go
+- Python  
+- Rust
+
+**Specializations:**
+- Web3 / Crypto / EVM Development
+- Marketing Sites & Business Solutions
+- Full-Stack Web Applications
+
+### 🌐 Business
+
+Visit my business site: **[sowe.tech](https://sowe.tech)**
+
+### 📫 Let's Connect
+
+Always open to discussing new opportunities and innovative projects in the Web3 space.
+
+---
+
+*Building the future of web technology, one commit at a time.*
